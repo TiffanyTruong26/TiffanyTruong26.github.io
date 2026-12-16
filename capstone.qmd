@@ -83,6 +83,7 @@ The top 5 departments remain consistent in terms of representation ranking acros
 
 The analysis of usage patterns based on semesters, departments/subject matters, course offerings, and publisher revealed several strong patterns. These patterns indicate changing resource usage, so our suggestions link student research behavior, enrollment, and publisher offerings to support navigating these shifts.
 
+![![image](link)](projects/capstone/capstone_dashboard_3.png)
 
 <details>
   <summary> Recommendation 1: Promote Library E-Resources Early in the Semester</summary>
@@ -104,8 +105,6 @@ The analysis of usage patterns based on semesters, departments/subject matters, 
   When considering publishers and representation of journals across departments,  Springer and Sage tend to have a larger collection of unique journals, but Taylor & Francis, though smaller by total count of journals, has a higher number of departments represented. Furthermore, analysis shows that WGS is unique as it is ranked lower in representation of journals, yet ranks higher in terms of requests, and requests per student enrolled in the department. Furthermore, for Taylor & Francis, WGS (along with Math) appears to be one of the most requested topics/departments. This may indicate that, at the least, resources for WGS should be considered. Taylor & Francis should also be considered because it represents a wider variety of departments and seems to fulfill requests for WGS materials.
 
 </details>
-
-![](projects/capstone/capstone_dashboard_3.png)
 
 ## Deliverables
 
