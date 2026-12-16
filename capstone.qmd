@@ -124,7 +124,7 @@ The analysis of usage patterns based on semesters, departments/subject matters, 
 
 ### Dashboard
 
-<iframe src="projects/capstone/capstone_dashboard_3.png" width="100%" height="800px"
+<iframe src="projects/capstone/projects/capstone/capstone_dashboard_3.pngs" width="100%" height="800px"
   style="border: 1px solid #ddd;">
 </iframe>
 
