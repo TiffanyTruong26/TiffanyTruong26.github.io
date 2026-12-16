@@ -1,0 +1,52 @@
+---
+title: "Healthcare Spending and Outcomes"
+description: "Visualizes State Clinical Spending and Health Outcomes to Advocate for Increased Equitable Preventative Spending in Healthcare "
+date: 2025-12-10
+image: titlepage.png
+categories: [course-work, python, visualization, public health]
+toc: true
+---
+
+<!-- ::: {.callout-tip appearance="simple"}
+This is a sample "other project" card. Copy this folder for each real project,
+edit the front matter (title, date, image, categories), and delete this example
+once you have your own.
+::: -->
+
+## About
+
+This project analyzes 30+ years of healthcare spending and health outcome data from the Centers for Medicare and Medicaid Services (CMS) and the Kaiser Family Foundation (KFF). Using data visualization and regression modeling, we identified a greater need for preventative spending and analysis of racial/geographic disparities to improve efficency of healthcare spending allocation.
+
+**Collaborators:** [Aiyana Brown](https://www.linkedin.com/in/aiyana-brown/)
+
+### What I did
+
+- Reviewed online sources to identify relevant, complete and credible data sources such as the Centers for Meidcare and Medicaid Services (CMS) and the Kaiser Family Foundation (KFF).
+
+- Utilized Python packages (Pandas, Matplotlib, Seaborn, scikitlearn) to visualize and model between state clinical spending and hospitalizations. 
+
+- Translated findings into key recommendations for stakeholders (e.g. policy makers and public health professionals) and presented findings to 30 people audience.
+
+##  Key Findings and Recommendations
+
+**Finding 1: Investment in Preventative Care Matters**  Spending on clinical and physician care has a strong correlation with lower hospitalization rates. Investing in this category prevents health emergencies. The current healthcare system creates inefficiency by targeting budget allocation to reactive care instead of preventive care. 
+
+**Recommendation:** Investment for the U.S. healthcare spending budget into prevention, such as clinical and physician care.
+
+
+**Finding 2: Demographic differences affect healthcare outcomes** Cost is a significant barrier to accessibility of preventative care, specifically doctor visits. Financial barriers disproportionally affect BIPOC communities, creating disparities and inequity in access to care based on ethnicity.Accessibility is also often influenced by geographic location, like in Alaska and the District of Colombia.
+
+**Recommendations:** 
+
+- Take equity into consideration when allocating funds to clinical care, using spending to help groups who face significant barriers to access
+
+- In the creation of new healthcare programs, explore nuances in regions with high hospitalizations and low clinical spending
+
+
+## Deliverables
+
+<iframe src="health_care_spending_outcomes.pdf" width="100%" height="800px"
+  style="border: 1px solid #ddd; margin-top: 1rem;">
+</iframe>
+
+- 🔗 [Slides](health_care_spending_outcomes.pdf)
