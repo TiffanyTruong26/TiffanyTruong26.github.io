@@ -56,8 +56,8 @@ English · Mandarin · Cantonese
 
 ::: {.g-col-12 .g-col-md-4}
 ### 📍 Based in
-Salem, OR<br>
-Open to relocation
+<div>Salem, OR</div>
+<div>Open to relocation</div>
 :::
 
 :::
