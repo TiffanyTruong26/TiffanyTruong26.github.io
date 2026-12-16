@@ -83,8 +83,6 @@ The top 5 departments remain consistent in terms of representation ranking acros
 
 The analysis of usage patterns based on semesters, departments/subject matters, course offerings, and publisher revealed several strong patterns. These patterns indicate changing resource usage, so our suggestions link student research behavior, enrollment, and publisher offerings to support navigating these shifts.
 
-![![image](link)](projects/capstone/capstone_dashboard_3.png)
-
 <details>
   <summary> Recommendation 1: Promote Library E-Resources Early in the Semester</summary>
 
