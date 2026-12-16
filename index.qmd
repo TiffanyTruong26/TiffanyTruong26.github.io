@@ -21,16 +21,13 @@ about:
       href: resume.qmd
 ---
 
-I translate messy data into insights and decisions that people can act on while maintaining 
-a community-centered approach. Having just finished my Bachelors in Public Health and I am 
-working on finishing my M.S. in Data Science at **Willamette University**.
+I translate messy health data into insights and decisions that people can act on while maintaining 
+a community-centered approach. I recently earned my Bachelors in Public Health and a Masters of Science in Data Science at **Willamette University**.
 
 I care about health equity, community engaged data processes, and translating data into actionable 
 insights for all audiences.
 
-**Currently looking for** research analyst and public health data roles
-starting August 2026. Feel free to [Get in touch](about.qmd) or grab my
-[resume](resume.qmd)!
+**Currently looking for** research analyst, public health data, evvaluation-related roles. Feel free to [Get in touch](about.qmd) or grab my [resume](resume.qmd)!
 
 ---
 
@@ -60,7 +57,7 @@ English · Mandarin · Cantonese
 ::: {.g-col-12 .g-col-md-4}
 ### 📍 Based in
 Salem, OR
-Open to remote and relocation
+[Open to remote, hybrid, relocation]
 :::
 
 :::
