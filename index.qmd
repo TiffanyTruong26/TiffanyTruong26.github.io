@@ -24,7 +24,7 @@ about:
 Hi! I'm Tiffany and I am passionate about combining qualitative and quantitative data to identify responsive, equity-driven insights. To do this, I specialize in community engaged research and evaluation processes. I also leverage technical strengths in R, SQL, Python, Data Visualization.
 
 
-Having recently earned my Bachelor’s in Public Health and my Master’s of Science in Data Science at **Willamette University**I am excited to bring a data lens to core public health issues and community health research. Together, these tools can help organizations and communities make evidence-based decisions that strengthen health equity.
+Having recently earned my Bachelor’s in Public Health and my Master’s of Science in Data Science at **Willamette University** I am excited to bring a data lens to core public health issues and community health research. Together, these tools can help organizations and communities make evidence-based decisions that strengthen health equity.
 
 
 **Currently looking for** research analyst, public health data, evaluation-related roles. Feel free to [Get in touch](about.qmd) or grab my [resume](resume.qmd)!
