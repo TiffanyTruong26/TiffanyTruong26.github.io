@@ -1,6 +1,6 @@
 ---
 title: "Tiffany Truong"
-subtitle: "M.S. Data Science Candidate · Willamette University"
+subtitle: "M.S. Data Science · B.A. Public Health · Willamette University"
 image: images/Truong_Tiffany_07_2026_img.jpg
 about:
   template: trestles
